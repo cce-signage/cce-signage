@@ -50,20 +50,6 @@
       "repeatAnchor": "2026-11-24"
     },
     {
-      "day": "Wednesday",
-      "time": "0900 - 1200",
-      "event": "Basic Rhythm Interpretation Test Out",
-      "location": "Classroom 121",
-      "eventDate": "2026-11-25"
-    },
-    {
-      "day": "Wednesday",
-      "time": "0800 - 1600",
-      "event": "Intern Education",
-      "location": "Classroom 120",
-      "eventDate": "2026-11-25"
-    },
-    {
       "day": "Monday",
       "time": "0900 - 1200",
       "event": "Glucommander Class",
@@ -142,6 +128,13 @@
       "event": "EM GME",
       "location": "Auditorium Room 115",
       "eventDate": "2026-12-03"
+    },
+    {
+      "day": "Friday",
+      "time": "0900 - 1200",
+      "event": "Florida Respiratory Leadership Network Meeting",
+      "location": "Conference Room 142",
+      "eventDate": "2026-12-04"
     }
   ]
 }
