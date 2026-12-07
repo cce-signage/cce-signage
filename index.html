@@ -500,11 +500,47 @@
     // Versioning: bump the patch for fixes, the minor for new features, and
     // the major for changes that break config.json compatibility. Update
     // SIGN_PUBLISHED whenever the version changes. Logged to the console.
-    const SIGN_VERSION = "2.10.0";
-    const SIGN_PUBLISHED = "2026-08-12";
+    const SIGN_VERSION = "2.11.0";
+    const SIGN_PUBLISHED = "2026-12-07";
     console.log(`CCES sign v${SIGN_VERSION} (${SIGN_PUBLISHED})`);
 
     const TIME_ZONE = "America/New_York";
+    const TIME_API_URL = "https://timeapi.io/api/Time/current/zone?timeZone=UTC";
+    let timeOffsetMs = 0;
+    let timeSyncInProgress = false;
+
+    // Keep using the device clock until an internet time request succeeds.
+    function signNow() {
+      return new Date(Date.now() + timeOffsetMs);
+    }
+
+    async function syncInternetTime() {
+      if (timeSyncInProgress) return;
+      timeSyncInProgress = true;
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 10000);
+      const started = Date.now();
+      try {
+        const response = await fetch(TIME_API_URL, { cache: "no-store", signal: controller.signal });
+        if (!response.ok) throw new Error("Time request failed.");
+        const data = await response.json();
+        const received = Date.now();
+        // The UTC endpoint returns an ISO timestamp without a zone suffix.
+        const timestamp = typeof data.dateTime === "string" ? data.dateTime : "";
+        if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?$/.test(timestamp)) throw new Error("Invalid time response.");
+        const serverTime = Date.parse(timestamp + "Z");
+        if (!Number.isFinite(serverTime) || received - started > 10000 || received < started) throw new Error("Invalid time sample.");
+        timeOffsetMs = serverTime - (started + received) / 2;
+        updateClock();
+        renderAgenda();
+        scheduleNightlyReload();
+      } catch (error) {
+        console.warn("Internet time unavailable; retaining the current clock:", error);
+      } finally {
+        clearTimeout(timeout);
+        timeSyncInProgress = false;
+      }
+    }
     const DISPLAY_WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 
     const defaultAgendaData = {
@@ -715,10 +751,8 @@
       return formatted.join(formatted.length > 1 ? " – " : "");
     }
 
-    // Single source of truth for "now" in Eastern time, independent of the
-    // signage player's OS timezone. Only requires the device clock to be
-    // accurate; a player mistakenly set to UTC still reads correctly.
-    function getEasternNow(reference = new Date()) {
+    // Shared time for the clock and agenda, displayed in Eastern time.
+    function getEasternNow(reference = signNow()) {
       const parts = new Intl.DateTimeFormat("en-US", {
         timeZone: TIME_ZONE,
         year: "numeric",
@@ -1063,18 +1097,14 @@
     }
 
     function startAgendaMinuteRefresh() {
-      let agendaRefreshInterval;
-
-      function refreshAgendaAtMinuteChange() {
-        renderAgenda();
-        if (!agendaRefreshInterval) {
-          agendaRefreshInterval = setInterval(renderAgenda, 60 * 1000);
+      let lastMinute = Math.floor(signNow().getTime() / 60000);
+      setInterval(() => {
+        const minute = Math.floor(signNow().getTime() / 60000);
+        if (minute !== lastMinute) {
+          lastMinute = minute;
+          renderAgenda();
         }
-      }
-
-      const now = new Date();
-      const millisecondsToNextMinute = ((60 - now.getSeconds()) * 1000) - now.getMilliseconds() + 250;
-      setTimeout(refreshAgendaAtMinuteChange, millisecondsToNextMinute);
+      }, 1000);
     }
 
     const audioTracks = [
@@ -1162,7 +1192,7 @@
     }
 
     function updateClock() {
-      const now = new Date();
+      const now = signNow();
       const clock = document.getElementById("clock");
 
       if (!document.getElementById("clock-time")) {
@@ -1202,13 +1232,15 @@
 
     // The TV never gets a manual refresh, so reload nightly at 3:30 AM ET to
     // pick up newly deployed index.html versions.
+    let nightlyReloadTimer;
     function scheduleNightlyReload() {
+      clearTimeout(nightlyReloadTimer);
       const targetMinutes = 3 * 60 + 30;
       let minutesUntil = targetMinutes - getEasternNow().minutes;
       if (minutesUntil <= 0) minutesUntil += 24 * 60;
       const delayMs = minutesUntil * 60000 + 30000;
       window.__nextReloadInMs = delayMs;
-      setTimeout(() => location.reload(), delayMs);
+      nightlyReloadTimer = setTimeout(() => location.reload(), delayMs);
     }
 
     window.addEventListener("DOMContentLoaded", () => {
@@ -1224,11 +1256,13 @@
       updateWeather();
       renderAgenda();
       loadRemoteAgendaData();
+      syncInternetTime();
       startAgendaMinuteRefresh();
       initializeSignageAudio();
       setInterval(updateClock, 1000);
       setInterval(updateWeather, 10 * 60 * 1000);
       setInterval(loadRemoteAgendaData, 5 * 60 * 1000);
+      setInterval(syncInternetTime, 60 * 60 * 1000);
     });
   </script>
 </head>
