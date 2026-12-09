@@ -34,41 +34,6 @@
       "repeatAnchor": "2026-09-24"
     },
     {
-      "day": "Monday",
-      "time": "0800 - 1800",
-      "event": "NAD Education Meeting",
-      "location": "Auditorium Room 134, Classroom 121, Classroom 120, Conference Room 142, Classroom 118",
-      "eventDate": "2026-12-07"
-    },
-    {
-      "day": "Monday",
-      "time": "0800 - 1100",
-      "event": "Nurse Residency Wrap Up/PTP",
-      "location": "Auditorium Room 115",
-      "eventDate": "2026-12-07"
-    },
-    {
-      "day": "Tuesday",
-      "time": "0800 - 1800",
-      "event": "NAD Education Meetin",
-      "location": "Auditorium Room 134, Classroom 121, Classroom 120, Conference Room 142, Classroom 118",
-      "eventDate": "2026-12-08"
-    },
-    {
-      "day": "Tuesday",
-      "time": "0830 - 1030",
-      "event": "Think Twice",
-      "location": "Auditorium Room 115",
-      "eventDate": "2026-12-08"
-    },
-    {
-      "day": "Tuesday",
-      "time": "1200 - 1400",
-      "event": "Code Blue",
-      "location": "Auditorium Room 115",
-      "eventDate": "2026-12-08"
-    },
-    {
       "day": "Wednesday",
       "time": "0800 - 1800",
       "event": "NAD Education Meeting",
@@ -94,13 +59,6 @@
       "time": "1000 - 0030",
       "event": "Defensive Documentation",
       "location": "Classroom 121",
-      "eventDate": "2026-12-10"
-    },
-    {
-      "day": "Thursday",
-      "time": "0700 - 1400",
-      "event": "EM GME",
-      "location": "Classroom 120",
       "eventDate": "2026-12-10"
     },
     {
