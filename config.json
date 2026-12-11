@@ -34,34 +34,6 @@
       "repeatAnchor": "2026-09-24"
     },
     {
-      "day": "Thursday",
-      "time": "0830 - 1700",
-      "event": "Nurse Residency Workshop 2",
-      "location": "Auditorium Room 134",
-      "eventDate": "2026-12-10"
-    },
-    {
-      "day": "Thursday",
-      "time": "1000 - 1230",
-      "event": "Defensive Documentation",
-      "location": "Auditorium Room 134",
-      "eventDate": "2026-12-10"
-    },
-    {
-      "day": "Thursday",
-      "time": "0800 - 1700",
-      "event": "Nurse Residency Skills",
-      "location": "Auditorium Room 115",
-      "eventDate": "2026-12-10"
-    },
-    {
-      "day": "Thursday",
-      "time": "0730 - 1630",
-      "event": "PCCN Review",
-      "location": "Classroom 121",
-      "eventDate": "2026-12-10"
-    },
-    {
       "day": "Friday",
       "time": "0900 - 1200",
       "event": "Basic Rhythm Interpretation Test Out",
@@ -81,6 +53,125 @@
       "event": "PCCN Review",
       "location": "Classroom 121",
       "eventDate": "2026-12-11"
+    },
+    {
+      "day": "Monday",
+      "time": "0800 - 1600",
+      "event": "Education Meeting/Retreat",
+      "location": "Classroom 121, Auditorium Room 134",
+      "eventDate": "2026-12-14"
+    },
+    {
+      "day": "Tuesday",
+      "time": "0830 - 1430",
+      "event": "Nurse Residency Prep",
+      "location": "Classroom 121",
+      "eventDate": "2026-12-15"
+    },
+    {
+      "day": "Tuesday",
+      "time": "0800 - 1630",
+      "event": "Sitters Training",
+      "location": "Conference Room 142",
+      "eventDate": "2026-12-15"
+    },
+    {
+      "day": "Tuesday",
+      "time": "0800 - 1600",
+      "event": "Intern Education",
+      "location": "Classroom 120",
+      "eventDate": "2026-12-15"
+    },
+    {
+      "day": "Tuesday",
+      "time": "1245 - 1345",
+      "event": "Education Interview",
+      "location": "Classroom 119",
+      "eventDate": "2026-12-15"
+    },
+    {
+      "day": "Tuesday",
+      "time": "0800 - 1200",
+      "event": "Antepartum Internship",
+      "location": "Classroom 118",
+      "eventDate": "2026-12-15"
+    },
+    {
+      "day": "Wednesday",
+      "time": "0900 - 1200",
+      "event": "Glucommander Class",
+      "location": "Classroom 121",
+      "eventDate": "2026-12-16"
+    },
+    {
+      "day": "Wednesday",
+      "time": "0800 - 1630",
+      "event": "Sitter Training",
+      "location": "Conference Room 142",
+      "eventDate": "2026-12-16"
+    },
+    {
+      "day": "Wednesday",
+      "time": "0800 - 1600",
+      "event": "Intern Education",
+      "location": "Classroom 120",
+      "eventDate": "2026-12-16"
+    },
+    {
+      "day": "Wednesday",
+      "time": "0900 - 1100",
+      "event": "Nurse Residency Prep",
+      "location": "Auditorium Room 115, Classroom 118",
+      "eventDate": "2026-12-16"
+    },
+    {
+      "day": "Wednesday",
+      "time": "1100 - 1500",
+      "event": "Simulation Education",
+      "location": "Auditorium Room 115",
+      "eventDate": "2026-12-16"
+    },
+    {
+      "day": "Thursday",
+      "time": "0900 - 1500",
+      "event": "Nurse Residency Orientation",
+      "location": "Classroom 121",
+      "eventDate": "2026-12-17"
+    },
+    {
+      "day": "Thursday",
+      "time": "0800 - 1630",
+      "event": "Sitters Training",
+      "location": "Conference Room 142",
+      "eventDate": "2026-12-17"
+    },
+    {
+      "day": "Thursday",
+      "time": "0800 - 1600",
+      "event": "Intern Education",
+      "location": "Classroom 120",
+      "eventDate": "2026-12-17"
+    },
+    {
+      "day": "Thursday",
+      "time": "0700 - 1400",
+      "event": "GME",
+      "location": "Auditorium Room 115",
+      "eventDate": "2026-12-17"
+    },
+    {
+      "day": "Thursday",
+      "time": "0800 - 1400",
+      "event": "Antepartum Internship",
+      "location": "Classroom 118",
+      "eventDate": "2026-12-17"
+    },
+    {
+      "day": "Friday",
+      "time": "0900 - 1500",
+      "event": "Nurse Residency Body System Workshop",
+      "location": "Classroom 121",
+      "eventDate": "2026-12-18"
     }
   ]
 }
