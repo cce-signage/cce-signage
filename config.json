@@ -34,31 +34,10 @@
       "repeatAnchor": "2026-09-24"
     },
     {
-      "day": "Monday",
-      "time": "0800 - 1600",
-      "event": "Intern Education",
-      "location": "Classroom 120",
-      "eventDate": "2026-12-21"
-    },
-    {
-      "day": "Monday",
-      "time": "0900 - 1600",
-      "event": "WFD Basic Rhythm Interpretation",
-      "location": "Auditorium Room 134",
-      "eventDate": "2026-12-21"
-    },
-    {
       "day": "Tuesday",
       "time": "0900 - 1100",
       "event": "Advanced Code Blue Class",
       "location": "Classroom 121",
-      "eventDate": "2026-12-22"
-    },
-    {
-      "day": "Tuesday",
-      "time": "0800 - 1630",
-      "event": "Sitters Training",
-      "location": "Conference Room 142",
       "eventDate": "2026-12-22"
     },
     {
@@ -81,13 +60,6 @@
       "event": "Antepartum Internship",
       "location": "Classroom 118",
       "eventDate": "2026-12-22"
-    },
-    {
-      "day": "Wednesday",
-      "time": "0800 - 1630",
-      "event": "Sitters Training",
-      "location": "Conference Room 142",
-      "eventDate": "2026-12-23"
     },
     {
       "day": "Wednesday",
