@@ -34,34 +34,6 @@
       "repeatAnchor": "2026-09-24"
     },
     {
-      "day": "Tuesday",
-      "time": "0900 - 1100",
-      "event": "Advanced Code Blue Class",
-      "location": "Classroom 121",
-      "eventDate": "2026-12-22"
-    },
-    {
-      "day": "Tuesday",
-      "time": "0800 - 1600",
-      "event": "Intern Education",
-      "location": "Classroom 120",
-      "eventDate": "2026-12-22"
-    },
-    {
-      "day": "Tuesday",
-      "time": "0900 - 1900",
-      "event": "WFD Basic Rhythm Interpretation",
-      "location": "Auditorium Room 134",
-      "eventDate": "2026-12-22"
-    },
-    {
-      "day": "Tuesday",
-      "time": "0800 - 1400",
-      "event": "Antepartum Internship",
-      "location": "Classroom 118",
-      "eventDate": "2026-12-22"
-    },
-    {
       "day": "Wednesday",
       "time": "0800 - 1600",
       "event": "Intern Education",
@@ -88,6 +60,61 @@
       "event": "Antepartum Internship",
       "location": "Classroom 118",
       "eventDate": "2026-12-23"
+    },
+    {
+      "day": "Monday",
+      "time": "0800 - 1600",
+      "event": "Intern Education",
+      "location": "Classroom 120",
+      "repeat": true,
+      "repeatAnchor": "2026-12-28"
+    },
+    {
+      "day": "Monday",
+      "time": "0800 - 1700",
+      "event": "Comeback Day",
+      "location": "Auditorium Room 134",
+      "eventDate": "2026-12-28"
+    },
+    {
+      "day": "Tuesday",
+      "time": "0800 - 1630",
+      "event": "Sitters Training",
+      "location": "Conference Room 142",
+      "repeat": true,
+      "repeatAnchor": "2026-12-29"
+    },
+    {
+      "day": "Tuesday",
+      "time": "0800 - 1600",
+      "event": "Intern Education",
+      "location": "Classroom 120",
+      "repeat": true,
+      "repeatAnchor": "2026-12-29"
+    },
+    {
+      "day": "Wednesday",
+      "time": "0800 - 1630",
+      "event": "Sitters Training",
+      "location": "Conference Room 142",
+      "repeat": true,
+      "repeatAnchor": "2026-12-30"
+    },
+    {
+      "day": "Wednesday",
+      "time": "0800 - 1600",
+      "event": "Intern Education",
+      "location": "Classroom 120",
+      "repeat": true,
+      "repeatAnchor": "2026-12-30"
+    },
+    {
+      "day": "Thursday",
+      "time": "0800 - 1630",
+      "event": "Sitters Training",
+      "location": "Conference Room 142",
+      "repeat": true,
+      "repeatAnchor": "2026-12-31"
     }
   ]
 }
